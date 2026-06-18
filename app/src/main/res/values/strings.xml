@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Customers List</string>
+    <string name="empty_list">No customers yet</string>
+    <string name="add_customer">Add customer</string>
+    <string name="delete_customer">Delete customer</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_email">Email</string>
+</resources>
